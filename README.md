@@ -64,5 +64,3 @@ As configurações de conexão devem ser realizadas conforme o ambiente de execu
 ## Projeto acadêmico
 
 Projeto desenvolvido como um projeto integrador para aplicação dos conceitos de programação orientada a objetos, banco de dados e analise e projeto de software
-
-Projeto desenvolvido como um projeto integrador para aplicação dos conceitos de programação orientada a objetos, banco de dados e analise e projeto de software
